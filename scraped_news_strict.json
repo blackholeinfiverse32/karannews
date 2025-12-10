@@ -1,0 +1,102 @@
+[
+  {
+    "headline": "Access to moneycontrol.com requires advanced scraping",
+    "content": "The website https://www.moneycontrol.com has strong anti-bot protection that requires advanced scraping techniques.",
+    "date": "2025-12-06",
+    "time": "11:59:48",
+    "sentiment": "neutral",
+    "summary": "Unable to fully scrape https://www.moneycontrol.com due to anti-bot protection. Advanced scraping techniques required.",
+    "source": "moneycontrol.com",
+    "url": "https://www.moneycontrol.com"
+  },
+  {
+    "headline": "Access to livemint.com requires advanced scraping",
+    "content": "The website https://www.livemint.com has strong anti-bot protection that requires advanced scraping techniques.",
+    "date": "2025-12-06",
+    "time": "12:00:55",
+    "sentiment": "neutral",
+    "summary": "Unable to fully scrape https://www.livemint.com due to anti-bot protection. Advanced scraping techniques required.",
+    "source": "livemint.com",
+    "url": "https://www.livemint.com"
+  },
+  {
+    "headline": "",
+    "content": "",
+    "date": "",
+    "time": "",
+    "sentiment": "",
+    "summary": "",
+    "source": "cnbc.com",
+    "url": "https://www.cnbc.com"
+  },
+  {
+    "headline": "Access to economictimes.indiatimes.com requires advanced scraping",
+    "content": "The website https://economictimes.indiatimes.com/news?from=mdr has strong anti-bot protection that requires advanced scraping techniques.",
+    "date": "2025-12-06",
+    "time": "12:02:00",
+    "sentiment": "neutral",
+    "summary": "Unable to fully scrape https://economictimes.indiatimes.com/news?from=mdr due to anti-bot protection. Advanced scraping techniques required.",
+    "source": "economictimes.indiatimes.com",
+    "url": "https://economictimes.indiatimes.com/news?from=mdr"
+  },
+  {
+    "headline": "Access to news.google.com requires advanced scraping",
+    "content": "The website https://news.google.com has strong anti-bot protection that requires advanced scraping techniques.",
+    "date": "2025-12-06",
+    "time": "12:00:38",
+    "sentiment": "neutral",
+    "summary": "Unable to fully scrape https://news.google.com due to anti-bot protection. Advanced scraping techniques required.",
+    "source": "news.google.com",
+    "url": "https://news.google.com"
+  },
+  {
+    "headline": "",
+    "content": "",
+    "date": "",
+    "time": "",
+    "sentiment": "",
+    "summary": "",
+    "source": "business-standard.com",
+    "url": "https://www.business-standard.com"
+  },
+  {
+    "headline": "Access to firstpost.com requires advanced scraping",
+    "content": "The website https://www.firstpost.com has strong anti-bot protection that requires advanced scraping techniques.",
+    "date": "2025-12-06",
+    "time": "11:59:47",
+    "sentiment": "neutral",
+    "summary": "Unable to fully scrape https://www.firstpost.com due to anti-bot protection. Advanced scraping techniques required.",
+    "source": "firstpost.com",
+    "url": "https://www.firstpost.com"
+  },
+  {
+    "headline": "Access to bbc.com requires advanced scraping",
+    "content": "The website https://www.bbc.com/news/world has strong anti-bot protection that requires advanced scraping techniques.",
+    "date": "2025-12-06",
+    "time": "12:00:29",
+    "sentiment": "neutral",
+    "summary": "Unable to fully scrape https://www.bbc.com/news/world due to anti-bot protection. Advanced scraping techniques required.",
+    "source": "bbc.com",
+    "url": "https://www.bbc.com/news/world"
+  },
+  {
+    "headline": "Access to worldbank.org requires advanced scraping",
+    "content": "The website https://www.worldbank.org has strong anti-bot protection that requires advanced scraping techniques.",
+    "date": "2025-12-06",
+    "time": "12:00:39",
+    "sentiment": "neutral",
+    "summary": "Unable to fully scrape https://www.worldbank.org due to anti-bot protection. Advanced scraping techniques required.",
+    "source": "worldbank.org",
+    "url": "https://www.worldbank.org"
+  },
+  {
+    "headline": "Access to federalreserve.gov requires advanced scraping",
+    "content": "The website https://www.federalreserve.gov has strong anti-bot protection that requires advanced scraping techniques.",
+    "date": "2025-12-06",
+    "time": "12:00:51",
+    "sentiment": "neutral",
+    "summary": "Unable to fully scrape https://www.federalreserve.gov due to anti-bot protection. Advanced scraping techniques required.",
+    "source": "federalreserve.gov",
+    "url": "https://www.federalreserve.gov"
+  }
+]
